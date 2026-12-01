@@ -49,7 +49,10 @@
     "winston": "^3.19.0"
   },
   "overrides": {
-    "dottie": "^2.0.7"
+    "dottie": "^2.0.7",
+    "sequelize": {
+      "uuid": "^14.0.0"
+    }
   },
   "devDependencies": {
     "@babel/preset-react": "^7.27.1",
